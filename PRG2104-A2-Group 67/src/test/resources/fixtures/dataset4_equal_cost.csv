@@ -1,0 +1,4 @@
+order_id,customer_id,restaurant_name,cuisine_type,cost_of_the_order,day_of_the_week,rating,food_preparation_time,delivery_time
+E1,C1,SamePriceA,American,15.00,Weekday,5,20,15
+E2,C2,SamePriceB,American,15.00,Weekend,4,21,16
+E3,C3,SamePriceC,American,15.00,Weekday,Not given,22,17
