@@ -1,0 +1,12 @@
+order_id,customer_id,restaurant_name,cuisine_type,cost_of_the_order,day_of_the_week,rating,food_preparation_time,delivery_time
+O1,C1,Gamma,Mexican,30.00,Weekend,5,25,20
+O2,C2,Beta,Italian,30.004,Weekday,4,20,16
+O3,C3,Beta,Italian,20.000,Weekend,5,22,16
+O4,C4,Alpha,Japanese,35.001,Weekday,5,24,14
+O5,C5,Alpha,Japanese,15.000,Weekend,Not given,20,14
+O6,C6,Delta,Italian,22.00,Weekday,3,25,18
+O7,C7,Epsilon,Mexican,18.00,Weekday,4,18,10
+O8,C8,Zeta,Japanese,17.00,Weekend,4,20,26
+O9,C9,Eta,Mexican,14.00,Weekday,5,19,24
+O10,C10,Theta,Italian,12.00,Weekend,3,22,28
+O11,C11,Iota,Japanese,10.00,Weekday,4,17,34
