@@ -16,6 +16,6 @@ case class InvalidNum(
                      value: String
                      ) extends ParseError
 
-case class DuplicateRecor(
+case class DuplicateRecord(
                          record: String
                          ) extends ParseError
