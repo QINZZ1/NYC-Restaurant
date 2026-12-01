@@ -1,0 +1,61 @@
+== DATA QUALITY ==
+read|1898
+accepted|1898
+rejected|0
+== Q1 ==
+1|Shake Shack|3579.53
+2|The Meatball Shop|2145.21
+3|Blue Ribbon Sushi|1903.95
+4|Blue Ribbon Fried Chicken|1662.29
+5|Parm|1112.76
+== Q2 ==
+American|14.12
+Chinese|14.12
+French|20.47
+Indian|16.15
+Italian|14.48
+Japanese|14.07
+Korean|12.18
+Mediterranean|14.00
+Mexican|15.57
+Middle Eastern|16.30
+Southern|16.11
+Spanish|16.52
+Thai|19.35
+Vietnamese|12.13
+== Q3 ==
+Kambi Ramen House|32.93|19.00
+Bhatti Indian Grill|31.12|22.50
+Lucky Strike|29.25|21.00
+Rohm Thai|29.10|23.00
+Klong|29.05|24.00
+Socarrat Paella Bar|25.22|20.00
+Byblos Restaurant|24.74|18.00
+Bistango|23.04|20.00
+Delicatessen|22.79|19.40
+Le Grainne Cafe|22.61|23.00
+Go! Go! Curry!|22.41|23.67
+DuMont Burger|21.95|23.00
+Chipotle Mexican Grill $1.99 Delivery|21.38|23.87
+Hill Country Fried Chicken|20.89|22.64
+Tarallucci e Vino Restaurant|20.35|24.00
+Dickson's Farmstand Meats|20.31|22.67
+CafÌ© China|19.90|23.67
+Westville Hudson|19.51|21.73
+Amma|19.17|21.50
+The Kati Roll Company|18.88|23.19
+Hangawi|18.75|21.00
+P.J. Clarke's|18.73|23.80
+El Parador Cafe|18.70|23.00
+Cafe Mogador|18.32|22.94
+Sushi of Gari|18.20|21.94
+Pinto Nouveau Thai Bistro|18.10|20.50
+Rubirosa|17.85|23.68
+Otto Enoteca Pizzeria|17.62|22.92
+Mission Cantina|17.49|23.80
+== Q4 ==
+0|4.47|10.66|400
+1|10.66|16.85|815
+2|16.85|23.03|261
+3|23.03|29.22|278
+4|29.22|35.41|144
