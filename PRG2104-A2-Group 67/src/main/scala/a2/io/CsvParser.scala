@@ -36,4 +36,46 @@ object CsvParser {
 
     (current.toString :: fields).reverse
   }
+
+  /** Separates CSV content into complete records. */
+  // ai-assisted: #3 (B)
+  def splitRecords(content: String): List[String] = {
+    val current = new StringBuilder
+    var records = List.empty[String]
+    var inQuotes = false
+    var i = 0
+
+    while (i < content.length) {
+      val ch = content.charAt(i)
+
+      if (ch == '"') {
+        current.append(ch)
+        inQuotes = !inQuotes
+
+      } else if ((ch == '\n' || ch == '\r') && !inQuotes) {
+        if (!current.toString.isBlank) {
+          records = current.toString :: records
+        }
+
+        current.clear()
+
+        if (ch == '\r' &&
+          i + 1 < content.length &&
+          content.charAt(i + 1) == '\n') {
+          i += 1
+        }
+
+      } else {
+        current.append(ch)
+      }
+
+      i += 1
+    }
+
+    if (!current.toString.isBlank) {
+      records = current.toString :: records
+    }
+
+    records.reverse
+  }
 }
