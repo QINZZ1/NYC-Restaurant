@@ -11,7 +11,7 @@ case class MissingField(
                        column: String
                        ) extends ParseError
 
-case class InvalidNum(
+case class InvalidNumber(
                      column: String,
                      value: String
                      ) extends ParseError
