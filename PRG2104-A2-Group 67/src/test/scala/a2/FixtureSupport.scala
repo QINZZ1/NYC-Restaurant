@@ -1,6 +1,6 @@
 package a2
 
-import a2.analysis.{EntityMeans, GroupMetric, HistogramBucket, RankedTotal, RetailOrder}
+import a2.analysis.{EntityMeans, GroupMetric, HistogramBucket, RankedTotal}
 import a2.io.CsvParser
 import a2.model.Row
 import scala.io.{Codec, Source}
@@ -43,21 +43,6 @@ object FixtureSupport:
           )
         case other =>
           throw IllegalArgumentException(s"Expected 9 columns in $resourcePath, got ${other.size}")
-    }
-
-  def loadDataset2Fixture(resourcePath: String): Seq[RetailOrder] =
-    readResourceLines(resourcePath).drop(1).map { line =>
-      CsvParser.splitLine(line) match
-        case List(orderId, store, dept, total, minutes) =>
-          RetailOrder(
-            orderId = orderId.trim,
-            storeName = store.trim,
-            department = dept.trim,
-            orderTotal = total.trim.toDouble,
-            fulfillmentMinutes = minutes.trim.toDouble
-          )
-        case other =>
-          throw IllegalArgumentException(s"Expected 5 columns in $resourcePath, got ${other.size}")
     }
 
   private def readResourceLines(resourcePath: String): Seq[String] =

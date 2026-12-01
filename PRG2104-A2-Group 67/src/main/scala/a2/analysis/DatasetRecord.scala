@@ -2,15 +2,6 @@ package a2.analysis
 
 import a2.model.Row
 
-/** Second shortlist dataset record (Retail Orders) used for Distinction Challenge D2. */
-final case class RetailOrder(
-    orderId: String,
-    storeName: String,
-    department: String,
-    orderTotal: Double,
-    fulfillmentMinutes: Double
-)
-
 /** Type class abstracting the domain fields required by Q1–Q3 across datasets
   * for Distinction Challenge D2.
   *
@@ -37,9 +28,7 @@ trait GenericAnalysis[A, R]:
   /** Executes the analysis over accepted records of type `A`. */
   def runOn(rows: Seq[A]): R
 
-/** Companion providing `given` instances of [[DatasetRecord]] for Dataset 4 (`Row`)
-  * and the second shortlist dataset (`RetailOrder`).
-  */
+/** Companion providing `given` instances of [[DatasetRecord]] for Dataset 4 (`Row`). */
 object DatasetRecord:
   /** Dataset 4 (NYC Restaurants) adapter. */
   given DatasetRecord[Row] with
@@ -47,10 +36,3 @@ object DatasetRecord:
     def category(record: Row): String = record.cuisineType
     def metric1(record: Row): Double = record.costOfTheOrder
     def metric2(record: Row): Double = record.deliveryTime
-
-  /** Second shortlist dataset (Retail Orders) adapter. */
-  given DatasetRecord[RetailOrder] with
-    def entity(record: RetailOrder): String = record.storeName
-    def category(record: RetailOrder): String = record.department
-    def metric1(record: RetailOrder): Double = record.orderTotal
-    def metric2(record: RetailOrder): Double = record.fulfillmentMinutes

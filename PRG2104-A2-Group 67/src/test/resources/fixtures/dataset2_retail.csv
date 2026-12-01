@@ -1,9 +1,0 @@
-order_id,store_name,department,order_total,fulfillment_minutes
-S1,South,Electronics,40.004,12
-S2,South,Grocery,20.000,16
-S3,East,Electronics,45.001,10
-S4,East,Home,15.000,18
-S5,North,Home,50.000,30
-S6,North,Grocery,30.000,30
-S7,West,Grocery,10.000,14
-S8,West,Home,10.000,14
