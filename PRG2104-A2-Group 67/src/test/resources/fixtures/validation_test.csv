@@ -1,0 +1,12 @@
+order_id,customer_id,restaurant_name,cuisine_type,cost_of_the_order,day_of_the_week,rating,food_preparation_time,delivery_time
+1,101,Alpha,Italian,25.00,Weekday,5,20,15
+2,102,Beta,Japanese,30.00,Weekend,Not given,25,20
+3,103,,Chinese,15.00,Weekday,4,15,10
+4,104,Gamma,Italian,abc,Weekday,5,20,15
+5,105,Delta,Chinese,20.00,Weekday,4,20
+1,101,Alpha,Italian,25.00,Weekday,5,20,15
+6,106,Epsilon,Indian,NaN,Weekend,5,25,20
+7,107,Zeta,Japanese,18.00,Weekday,4,20,15
+
+8,108,"Cafe, Bistro",French,35.00,Weekend,5,25,20
+9,109,Eta,Italian,Infinity,Weekend,5,20,15
